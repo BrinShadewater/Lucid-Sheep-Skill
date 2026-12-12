@@ -1,0 +1,4 @@
+# The outbound check creates this personal list locally on first use.
+/tools/scrub_private.txt
+__pycache__/
+*.py[cod]
