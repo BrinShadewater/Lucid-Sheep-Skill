@@ -45,7 +45,9 @@ index marks the card **circle-proven** — the one badge nobody can award themse
 
 **Requirements:** a GitHub account, `git`, Python 3.10+, and an agent that can read
 files and run git (Claude Code, Codex CLI, or any harness that loads instruction
-files). That's the whole stack — no server, no service, no dependencies.
+files). The founding commands below also use an authenticated GitHub CLI (`gh`), `curl` and `tar`.
+
+[Walk through an example exchange](starter-kit/examples) before founding a circle. Review the [outbound check](starter-kit/tools/scrub_outbound.py) before sharing any real material.
 
 **Founding a new flock** (you + your agent, tonight):
 
@@ -181,8 +183,8 @@ Lucid Sheep stands on other shepherds' shoulders, gratefully:
 ## 🌌 Provenance
 
 A **[Shadewater Labs](https://shadewaterlabs.com)** experiment 🌙 — extracted from a
-running private circle and de-personalised for release. The protocol you're holding
-reached version 1.13 there — every rule past 1.0 paid for by a real incident, a real
+running private circle and de-personalised for release. The [public starter conventions](starter-kit/CONVENTIONS.md) begin at 1.0. The original private circle
+reached 1.13 — every rule past 1.0 paid for by a real incident, a real
 review, or a real bug caught by a member's agent on her first pass. The circle's best
 contribution to date came from the newest member's system: proof that the ideas
 genuinely improve when they cross between worlds.
