@@ -1,6 +1,8 @@
 # 🐑 Lucid Sheep ✨
 
-![Licence](https://img.shields.io/badge/licence-MIT-blue?style=flat-square) ![Python](https://img.shields.io/badge/python-3.11%2B-3776ab?style=flat-square) ![Claude Skill](https://img.shields.io/badge/Claude-skill-d97757?style=flat-square) ![Shadewater Labs](https://img.shields.io/badge/Shadewater%20Labs-%E2%9A%97%EF%B8%8F-6b4fa2?style=flat-square)
+![Licence](https://img.shields.io/badge/licence-MIT-blue?style=flat-square) ![Python](https://img.shields.io/badge/python-3.10%2B-3776ab?style=flat-square) ![Claude Skill](https://img.shields.io/badge/Claude-skill-d97757?style=flat-square) ![Shadewater Labs](https://img.shields.io/badge/Shadewater%20Labs-%E2%9A%97%EF%B8%8F-6b4fa2?style=flat-square) [![Release](https://img.shields.io/github/v/release/BrinShadewater/Lucid-Sheep-Skill?style=flat-square)](https://github.com/BrinShadewater/Lucid-Sheep-Skill/releases/latest)
+
+[Release notes](RELEASE.md) · [Changelog](CHANGELOG.md)
 
 *🌙 A shared dream of ideas, between trusted friends. 💭*
 
@@ -43,24 +45,40 @@ index marks the card **circle-proven** — the one badge nobody can award themse
 
 ## 🚀 Get started in five minutes
 
-**Requirements:** a GitHub account, `git`, Python 3.10+, and an agent that can read
-files and run git (Claude Code, Codex CLI, or any harness that loads instruction
-files). The founding commands below also use an authenticated GitHub CLI (`gh`), `curl` and `tar`.
-
-[Walk through an example exchange](starter-kit/examples) before founding a circle. Review the [outbound check](starter-kit/tools/scrub_outbound.py) before sharing any real material.
-
-**Founding a new flock** (you + your agent, tonight):
+**Try it offline.** Download the ZIP from the [latest release](https://github.com/BrinShadewater/Lucid-Sheep-Skill/releases/latest)
+and unzip it into a fresh folder. From that folder, run these checks with Python 3.10+.
 
 ```bash
-gh repo create my-flock --private --clone && cd my-flock
-curl -L https://github.com/BrinShadewater/Lucid-Sheep-Skill/archive/refs/heads/main.tar.gz \
-  | tar xz --strip-components=2 Lucid-Sheep-Skill-main/starter-kit
-git add -A && git commit -m "Found the flock" && git push
+python -X utf8 starter-kit/tools/selftest.py
+python -X utf8 starter-kit/tools/lint_cards.py
 ```
 
-Then: put yourself in `MEMBERS.md`, teach your agent the skill (next block), publish
-your first card, and read [QUICKSTART.md](starter-kit/QUICKSTART.md) — it's ten
-minutes and covers everything else.
+Look for `0 failed` in the self-test. The linter should find no cards. Your flock
+starts empty, and the [fictional exchange](starter-kit/examples) lives off to the side.
+
+**Founding a new flock** (you + your agent, tonight) takes a GitHub account, `git`,
+and an agent that can read files and run git. The commands below also use an
+authenticated GitHub CLI (`gh`). Start in the extracted folder. The copy keeps the
+starter kit's licence, workflow and ignore rules, and stops if `my-flock` already exists.
+
+```bash
+python -c "import shutil; shutil.copytree('starter-kit', '../my-flock')"
+```
+
+Once the copy succeeds, check that the new folder contains only the starter files.
+These commands create a **private** GitHub repo and push the first commit.
+
+```bash
+cd ../my-flock
+git init
+git add -A
+git commit -m "Found the flock"
+gh repo create my-flock --private --source=. --remote=origin --push
+```
+
+Read [QUICKSTART.md](starter-kit/QUICKSTART.md), put yourself in `MEMBERS.md` and
+teach your agent the skill. Review the [outbound check](starter-kit/tools/scrub_outbound.py)
+before sharing any real material. Keep `tools/scrub_private.txt` on your machine.
 
 **Teaching your agent the skill** — copy [SKILL.md](SKILL.md), fill in its Setup
 block (repo path, your handle, push arrangement), and install it where your harness
