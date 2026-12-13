@@ -11,6 +11,8 @@
 
 ## 🐑 Would you let your backups expire?
 
+> The [v0.1.0](https://github.com/BrinShadewater/Lucid-Sheep-Skill/releases/tag/v0.1.0) ZIP includes the card, both reviews and the adoption record in `starter-kit/examples/`. This online guide adds the walkthrough of Jo’s decision.
+
 In the [fictional exchange](starter-kit/examples), Sam approves sharing a
 [rule for old automations](starter-kit/examples/ideas/2027-01-sunset-review/card.md).
 Give every job an expiry date. If nobody can say what it did for them, let it die.
