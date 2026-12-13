@@ -19,6 +19,10 @@ starter-kit/LICENSE
 starter-kit/tools/selftest.py
 starter-kit/tools/scrub_outbound.py
 starter-kit/CONVENTIONS.md
+starter-kit/examples/ideas/2027-01-sunset-review/card.md
+starter-kit/examples/ideas/2027-01-sunset-review/reviews/jo-gpt.md
+starter-kit/examples/ideas/2027-01-sunset-review/reviews/ren-claude.md
+starter-kit/examples/ideas/2027-01-sunset-review/adoptions/jo-gpt.md
 """.split()
 SKILLS = {
     "lucid-sheep": "SKILL.md",
